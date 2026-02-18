@@ -1,0 +1,29 @@
+- two flatmates share a bill proportionally on how many days they spent in the house
+- a flatmate travelled for 10 days and another one 5 days => the second flatmate will pay more because he was in the house for longer time and consumed water and energy
+
+Ex:
+Hey user, enter the bill amount: (value)
+Enter the bill period: (period: ex. december 2025)
+Who are you: (name)
+How many days did (name) stay in the house during the bill period: (nr of days)
+Who is the flatmate: (name)
+How many days did (flatmate) stay in the house during the bill period: (nr of days)
+
+ANSWER:
+(name) pays (amount1)
+(flatmate) pays (amount2)
+
+FORMULA:
+
+
+IMPORTANT!
+The app will generate a BILL PDF of the following format and store it in the folder:
+
+    -ICON-                FLATMATES BILL
+
+        PERIOD:         period
+        Flatmate1:      amount1
+        Flatmate2:      amount2
+
+The app will return a link to a cloud server that stores the PDF above.
+
